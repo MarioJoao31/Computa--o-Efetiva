@@ -1,0 +1,11 @@
+streamlit
+pytest
+pyspellchecker
+ffmpeg-python
+openai-whisper
+librosa
+numpy
+nltk
+openai-whisper 
+librosa 
+numpy
